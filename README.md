@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../logo.png" alt="Henrik & Bjørn Logo" width="150" />
+<img src="HB_LogoV2.jpeg" alt="Henrik & Bjørn Logo" width="150" />
 
 # Henrik & Bjørn
 ### En dataingeniør-journey

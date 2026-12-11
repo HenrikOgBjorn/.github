@@ -6,8 +6,9 @@
 ### En dataingeniør-journey
 
 [![Live Site](https://img.shields.io/badge/Live_Site-henrikogbjorn.no-2ea44f?style=for-the-badge&logo=firefox&logoColor=white)](https://henrikogbjorn.no/)
-[![NTNU Gjøvik](https://img.shields.io/badge/NTNU_Gjøvik-Dataingeniør-00509e?style=for-the-badge&logo=academia&logoColor=white)](https://www.ntnu.no/)
-![Status](https://img.shields.io/badge/Status-Studenter-blue?style=for-the-badge)
+![NTNU Gjøvik](https://img.shields.io/badge/NTNU_Gjøvik-00509e?style=for-the-badge&logo=academia&logoColor=white)
+![Dataingeniør](https://img.shields.io/badge/Dataingeni%C3%B8r-00509e?style=for-the-badge)
+![Studenter](https://img.shields.io/badge/Studenter-00509e?style=for-the-badge)
 
 > *"Prosjekter, studier og det vi lærer på veien – også det som ikke fungerte på første forsøk."*
 
